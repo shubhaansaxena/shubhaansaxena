@@ -101,8 +101,67 @@
            width="40"/>
     </td>
     <td align="center">
-      <img src="https://www.ve
+      <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg"
+           alt="Apache Kafka"
+           title="Apache Kafka"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
+           alt="Docker"
+           title="Docker"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"
+           alt="Linux"
+           title="Linux / Unix"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"
+           alt="Git"
+           title="Git / Version Control"
+           width="40"/>
+    </td>
+  </tr>
 
+  <!-- Cloud & Visualization -->
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+           alt="AWS"
+           title="AWS (EC2, S3, Lambda)"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://www.vectorlogo.zone/logos/snowflake/snowflake-icon.svg"
+           alt="Snowflake"
+           title="Snowflake Data Warehouse"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://www.vectorlogo.zone/logos/tableau/tableau-icon.svg"
+           alt="Tableau"
+           title="Tableau"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
+           alt="Power BI"
+           title="Power BI"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg"
+           alt="Jupyter"
+           title="Jupyter Notebooks"
+           width="40"/>
+    </td>
+  </tr>
+</table>
+
+<p><em>Focused on data science, analytics, and production-ready ML systems.</em></p>
 
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shubhkanodia&show_icons=true&locale=en&layout=compact" alt="shubhkanodia" /></p>

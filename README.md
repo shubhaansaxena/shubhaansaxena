@@ -29,13 +29,13 @@
     <td align="center">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
            alt="Python"
-           title="Python (Pandas, NumPy, ML, ETL)"
+           title="Python"
            width="40"/>
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg"
            alt="R"
-           title="R (Statistics, Econometrics)"
+           title="R"
            width="40"/>
     </td>
     <td align="center">
@@ -47,13 +47,7 @@
     <td align="center">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
            alt="SQL"
-           title="SQL (MySQL, Snowflake)"
-           width="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-           alt="Java"
-           title="Java"
+           title="SQL"
            width="40"/>
     </td>
   </tr>
@@ -84,12 +78,6 @@
            title="PyTorch"
            width="40"/>
     </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-icon.svg"
-           alt="OpenCV"
-           title="OpenCV"
-           width="40"/>
-    </td>
   </tr>
 
   <!-- Data Engineering -->
@@ -98,12 +86,6 @@
       <img src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg"
            alt="Apache Spark"
            title="Apache Spark / PySpark"
-           width="40"/>
-    </td>
-    <td align="center">
-      <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg"
-           alt="Apache Kafka"
-           title="Apache Kafka"
            width="40"/>
     </td>
     <td align="center">
@@ -152,21 +134,11 @@
            title="Power BI"
            width="40"/>
     </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg"
-           alt="Jupyter"
-           title="Jupyter Notebooks"
-           width="40"/>
-    </td>
   </tr>
 </table>
 
 <p><em>Focused on data science, analytics, and production-ready ML systems.</em></p>
 
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shubhkanodia&show_icons=true&locale=en&layout=compact" alt="shubhkanodia" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shubhkanodia&show_icons=true&locale=en" alt="shubhkanodia" /></p>
 
 # 🚀 Developer Quote of the Day
 

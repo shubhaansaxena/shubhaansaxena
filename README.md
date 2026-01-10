@@ -16,7 +16,7 @@
 <a href="https://www.linkedin.com/in/shubhaan-saxena/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shubhaan saxena" height="30" width="40" /></a>
 <hr/>
 
-<img align="center" alt="Data Science" width="330" src="https://cdn.dribbble.com/users/4055494/screenshots/15215756/media/d2b66c4ca0192aa26d103448b3d1518b.gif">https://user-images.githubusercontent.com/86153190/180595867-8ba21e63-0cbc-46fc-a186-c749f56d921e.jpg
+<img align="center" alt="Data Science" width="330" src="https://user-images.githubusercontent.com/86153190/180595867-8ba21e63-0cbc-46fc-a186-c749f56d921e.jpg">
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
 <table>

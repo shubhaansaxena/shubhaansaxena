@@ -24,38 +24,85 @@
 <h3 align="left">Languages & Tools</h3>
 
 <table>
+  <!-- Core Languages -->
   <tr>
-    <!-- Core Languages -->
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="SQL" width="40"/></td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
+           alt="Python"
+           title="Python (Pandas, NumPy, ML, ETL)"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg"
+           alt="R"
+           title="R (Statistics, Econometrics)"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg"
+           alt="Bash"
+           title="Bash / Shell Scripting"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
+           alt="SQL"
+           title="SQL (MySQL, Snowflake)"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
+           alt="Java"
+           title="Java"
+           width="40"/>
+    </td>
   </tr>
 
+  <!-- Data Science & Machine Learning -->
   <tr>
-    <!-- Data Science & ML -->
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40"/></td>
-    <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40"/></td>
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40"/></td>
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40"/></td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg"
+           alt="Pandas"
+           title="Pandas"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg"
+           alt="Scikit-learn"
+           title="Scikit-learn"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg"
+           alt="TensorFlow"
+           title="TensorFlow"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg"
+           alt="PyTorch"
+           title="PyTorch"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-icon.svg"
+           alt="OpenCV"
+           title="OpenCV"
+           width="40"/>
+    </td>
   </tr>
 
+  <!-- Data Engineering -->
   <tr>
-    <!-- Data Engineering -->
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg" alt="Spark" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40"/></td>
-  </tr>
+    <td align="center">
+      <img src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg"
+           alt="Apache Spark"
+           title="Apache Spark / PySpark"
+           width="40"/>
+    </td>
+    <td align="center">
+      <img src="https://www.ve
 
-  <tr>
-    <!-- Cloud & Visualization -->
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40"/></td>
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/snowflake/snowflake-icon.svg" alt="Snowflake" width="40"/></td>
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/tableau/tableau-icon.svg" alt="Tableau" width="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="40"/></td>
-  </tr>
-</table>
 
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shubhkanodia&show_icons=true&locale=en&layout=compact" alt="shubhkanodia" /></p>

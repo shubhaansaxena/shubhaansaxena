@@ -5,7 +5,7 @@
 
 - 👯 I’m looking to collaborate on **Data Science, AI/ML, and Data Engineering Projects**
 
-- 💬 Ask me about **Data Science, Investing & Strategy Consulting**
+- 💬 Ask me about **Data Science, Investing & Consulting**
 
 - 📫 Reach out at **smsaxena@scu.edu**
 

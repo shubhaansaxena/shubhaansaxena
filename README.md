@@ -9,7 +9,7 @@
 
 - 📫 Reach out at **smsaxena@scu.edu**
 
-- ⚡ Fun fact **I play basketball🏀 and am getting into chess♟️ (1100 elo on chess.com)**
+- ⚡ Fun fact **I play basketball🏀 and chess♟️ (1150 elo on chess.com)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

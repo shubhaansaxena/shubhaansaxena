@@ -7,7 +7,7 @@
 
 - 💬 Ask me about **Data Science, Investing & Consulting**
 
-- 📫 Reach out at **smsaxena@scu.edu**
+- 📫 Reach out at **shubhaan.saxena@gmail.com**
 
 - ⚡ Fun fact **I play basketball🏀 and chess♟️ (1150 elo on chess.com)**
 
